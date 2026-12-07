@@ -42,63 +42,28 @@ Whose ending, and whose reprise?<br>
 Whose blank page and whose skin seized?</p>
 </div>
 
-### <a href="https://thelemonbot.wordpress.com/2026/10/28/sooth-nail/" rel="noreferrer" target="_blank">sooth & nail</a>
+### <a href="https://thelemonbot.wordpress.com/2026/12/03/regular/" rel="noreferrer" target="_blank">Regular</a>
 
 <div class="poem">
-<p>hold fast my skin,<br>
-contain what’s within me;<br>
-don’t open up steaming<br>
-on water or whim</p>
-<p>something beneath<br>
-fast pulsing or breathing,<br>
-stuck under a nail bed<br>
-of hands or my feet</p>
-<p>sitting at home<br>
-but home once forgotten,<br>
-I peer inside of my being<br>
-fibre and bone</p>
-<p>structured and dry,<br>
-a plan of a plan I see<br>
-patiently screaming<br>
-this mouth or an eye</p>
-<p>something distracts<br>
-there in the ground I keep<br>
-plastic syringe I must<br>
-throw away fast</p>
-<p>was it not pain?<br>
-no, tenderness at worst<br>
-exposed and sweating<br>
-but fearless frame</p>
-<p>pores open wide<br>
-visceral feeling<br>
-inviting me gently to<br>
-see what’s inside</p>
-<p>see sooth, and say<br>
-what this partial membrane<br>
-holds within and without<br>
-not seance but song</p>
-<p>clear as the night<br>
-watery organs<br>
-not full moon, not half dog<br>
-but sobering light</p>
-<p>two birds, two stones<br>
-council of matriarchs<br>
-skeleton woman<br>
-from dreams long ago</p>
-<p>what did she say?<br>
-nothing at all at first,<br>
-looks of assurance<br>
-I’m not going away</p>
-<p>and in this dream<br>
-not in a dungeon, no<br>
-sitting up, I awake<br>
-surrogate stream</p>
-<p>hold fast my skin,<br>
-I know what’s within me;<br>
-a channel, a river bed<br>
-water and whim.</p>
+<p>I pull the hood of my plain blue black jacket over<br>
+My head wandering into the rain<br>
+Double cheeseburger pickles special sauce<br>
+Handed over hand-to-hand, special pause<br>
+Hard ground beneath my slippery sole<br>
+Wired earphones shivering in the constant noise<br>
+Lo-fi high-vis slow motion fast street<br>
+Is that gravel? Yeah that’s gravel<br>
+Grey small numerous but numinous<br>
+Ordinary indistinguishable strength in numbers<br>
+Every bit been through unimaginable grind<br>
+School of hard rocks, I drop some mustard<br>
+The air looks at me like I’m the art show<br>
+Three, four flicks of acrylic<br>
+Really let the medium shine through the canvas<br>
+I’m 82 different shades of the same three colors<br>
+Red green and not enough blue<br>
+Red green and not enough blue</p>
 </div>
-
 
 ### <a href="https://thelemonbot.wordpress.com/2023/05/23/ephemera/" rel="noreferrer" target="_blank">ephemera.</a>
 
