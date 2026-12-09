@@ -103,6 +103,17 @@ footer * {
   font-size: 0.875em;
 }
 
+footer .not-by-ai {
+  display: inline-block;
+  margin-top: 2em;
+}
+
+footer .not-by-ai img {
+  display: block;
+  height: 42px;
+  width: auto;
+}
+
 /* Mobile accessibility */
 nav a {
   padding: 3px 0;
