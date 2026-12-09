@@ -104,8 +104,9 @@ footer * {
 }
 
 footer .not-by-ai {
-  display: inline-block;
-  margin-top: 2em;
+  display: block;
+  margin-top: -2.5em;
+  width: fit-content;
 }
 
 footer .not-by-ai img {
