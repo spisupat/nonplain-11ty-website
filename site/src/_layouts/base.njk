@@ -63,6 +63,9 @@
     </main>
 
     <footer>
+      {%- if page.url == '/poetry/' %}
+      <img class="human-badge" src="/assets/written-by-a-human.svg" alt="Written by a human" width="88" height="31">
+      {%- endif %}
     </footer>
   </body>
 </html>
