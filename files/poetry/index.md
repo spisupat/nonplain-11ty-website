@@ -6,6 +6,16 @@ eleventyNavigation:
 
 A few selected poems. The rest are on [wordpress](https://thelemonbot.wordpress.com).
 
+### <a href="https://thelemonbot.wordpress.com/2025/03/18/sunflower-sweater-weather/" rel="noreferrer" target="_blank">sunflower sweater weather.</a>
+
+<div class="poem">
+<p>sunrises &emsp;&emsp;&emsp; aren’t &emsp;&emsp;&emsp; overrated<br>
+but&emsp; rising&emsp; to &emsp;your &emsp;glowing<br>
+countenance from the depths<br>
+of dreamland is far more<br>
+like living the dream.</p>
+</div>
+
 ### <a href="https://thelemonbot.wordpress.com/2026/12/08/noncooperation/" rel="noreferrer" target="_blank">noncooperation</a>
 
 <div class="poem">
